@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="浜名湖うなぎの魅力を伝える公式サイト。浜名湖の恵みを受けて育った極上のうなぎと、伝統の蒲焼きの技術をご紹介します。" />
+  <title>浜名湖うなぎ | 湖の恵み、極上の味</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500;700;900&family=Noto+Sans+JP:wght@300;400;500;700&family=Shippori+Mincho:wght@400;500;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%9F%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <!-- 装飾：和紙テクスチャ -->
+  <div class="paper-texture" aria-hidden="true"></div>
+
+  <!-- ヘッダー / ナビ -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="浜名湖うなぎ トップへ">
+        <span class="brand-mark">
+          <svg viewBox="0 0 64 32" width="44" height="22" aria-hidden="true">
+            <path d="M2 16 C 12 4, 22 28, 32 16 S 52 4, 62 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+            <circle cx="6" cy="15" r="1.2" fill="currentColor" />
+            <path d="M4 17 l-3 -1 l3 0" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-jp">浜名湖うなぎ</span>
+          <span class="brand-en">HAMANAKO UNAGI</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="メインナビゲーション">
+        <ul>
+          <li><a href="#about">浜名湖うなぎとは</a></li>
+          <li><a href="#tradition">三大産地</a></li>
+          <li><a href="#craft">職人の技</a></li>
+          <li><a href="#shops">名店紹介</a></li>
+          <li><a href="#visit">アクセス</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="メニューを開く" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ヒーロー -->
+  <section class="hero" id="top">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-gradient"></div>
+      <div class="hero-pattern"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow"><span>湖の恵み・極上の味</span></p>
+      <h1 class="hero-title">
+        <span class="char" style="--i:0">浜</span><span class="char" style="--i:1">名</span><span class="char" style="--i:2">湖</span>
+        <span class="hero-sep" aria-hidden="true">／</span>
+        <span class="char" style="--i:3">う</span><span class="char" style="--i:4">な</span><span class="char" style="--i:5">ぎ</span>
+      </h1>
+      <p class="hero-lead">
+        風光明媚な浜名湖のほとりで、<br />
+        四百余年の歴史を紡ぐ極上のうなぎ。
+      </p>
+      <div class="hero-cta">
+        <a href="#about" class="btn btn-primary">物語を読む</a>
+        <a href="#shops" class="btn btn-ghost">名店を見る</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <span>SCROLL</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+
+    <!-- 装飾：波 -->
+    <svg class="hero-wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,64 C240,120 480,0 720,48 C960,96 1200,32 1440,72 L1440,120 L0,120 Z" fill="currentColor" />
+    </svg>
+  </section>
+
+  <!-- 紹介 -->
+  <section class="section section-about" id="about">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-eyebrow">About Hamana-ko Unagi</p>
+        <h2 class="section-title">浜名湖うなぎとは</h2>
+        <div class="title-rule" aria-hidden="true"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="lead">
+            浜名湖は、本州の中央、静岡県西部に広がる汽水湖。<br />
+            温暖な気候と豊かな自然に恵まれ、古くからうなぎ養殖の好適地として知られてきました。
+          </p>
+          <p>
+            天竜川と都田川が注ぎ、遠州灘と繋がる浜名湖は、<strong>「三方良し」</strong>の条件—<em>良い水、良い餌、良い職人</em>—が揃う稀有な地。
+            江戸時代の元和年間（1615年頃）に徳川家康公の命で始まったとされる養殖は、四百余年の時を経て、今なお日本の食文化を彩り続けています。
+          </p>
+          <p>
+            脂が程よく乗り、身の締まりが良い——。口に含むと、湖と海の両方の滋味を纏った、<strong>唯一無二の味</strong>が広がります。
+          </p>
+        </div>
+
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num" data-target="400">0</span>
+            <span class="stat-unit">年超</span>
+            <span class="stat-label">養殖の歴史</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-target="3">0</span>
+            <span class="stat-unit">大産地</span>
+            <span class="stat-label">日本三大うなぎの里</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-target="65">0</span>
+            <span class="stat-unit">km²</span>
+            <span class="stat-label">浜名湖の面積</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-target="100">0</span>
+            <span class="stat-unit">%</span>
+            <span class="stat-label">天然・養殖のこだわり</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 三大産地 -->
+  <section class="section section-tradition" id="tradition">
+    <div class="container">
+      <div class="section-head section-head-light">
+        <p class="section-eyebrow">One of Japan's Three Great Unagi</p>
+        <h2 class="section-title">日本三大うなぎの里</h2>
+        <div class="title-rule" aria-hidden="true"></div>
+      </div>
+
+      <p class="section-lead">
+        浜名湖産うなぎは、愛知県三河一色・鹿児島県大隅と並ぶ<strong>「日本三大うなぎの里」</strong>の一つ。<br />
+        それぞれの土地が育む独自の味わいを、受け継がれてきた技で仕上げています。
+      </p>
+
+      <div class="tradition-grid">
+        <article class="tradition-card">
+          <div class="card-num">壱</div>
+          <h3>浜名湖</h3>
+          <p class="card-region">静岡県</p>
+          <p>汽水湖の恵みを受けた、身質しっかり・脂のり上品。万能型の味わい。</p>
+        </article>
+        <article class="tradition-card featured">
+          <div class="card-num">弐</div>
+          <h3>三河一色</h3>
+          <p class="card-region">愛知県</p>
+          <p>木曽三川の清流で育つ、香り豊かでふっくら柔らかな伝統の味。</p>
+        </article>
+        <article class="tradition-card">
+          <div class="card-num">参</div>
+          <h3>大隅半島</h3>
+          <p class="card-region">鹿児島県</p>
+          <p>温暖な気候と天然資源を生かし、大ぶりでコクのある濃厚な味。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 職人の技 -->
+  <section class="section section-craft" id="craft">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-eyebrow">The Art of Kabayaki</p>
+        <h2 class="section-title">蒲焼きの工程</h2>
+        <div class="title-rule" aria-hidden="true"></div>
+      </div>
+
+      <p class="section-lead">
+        一尾のうなぎが極上の蒲焼きになるまで——。<br />
+        浜名湖の職人が守る、<strong>「串打ち三年、裂き八年、焼き一生」</strong>の教え。
+      </p>
+
+      <ol class="craft-steps">
+        <li class="step">
+          <div class="step-num">01</div>
+          <h3>選別（せんべつ）</h3>
+          <p>活きの良いうなぎだけを厳選。目利きが長年の経験で状態を見極めます。</p>
+        </li>
+        <li class="step">
+          <div class="step-num">02</div>
+          <h3>裂き（さき）</h3>
+          <p>背開きにして骨を取り除く、職人技の真骨頂。包丁さばきで身質を保ちます。</p>
+        </li>
+        <li class="step">
+          <div class="step-num">03</div>
+          <h3>串打ち（くしうち）</h3>
+          <p>打ち方一つで焼き上がりが変わる、繊細かつ重要な工程。均一な火入れの要。</p>
+        </li>
+        <li class="step">
+          <div class="step-num">04</div>
+          <h3>白焼き（しろやき）</h3>
+          <p>蒸さずに地焼きで香ばしく。うなぎ本来の旨味と脂を最大限に引き出します。</p>
+        </li>
+        <li class="step">
+          <div class="step-num">05</div>
+          <h3>蒸し（むし）</h3>
+          <p>ふんわりと蒸し上げて余分な脂を落とす、口どけの良い食感へと仕立てる工程。</p>
+        </li>
+        <li class="step">
+          <div class="step-num">06</div>
+          <h3>蒲焼き（かばやき）</h3>
+          <p>創業百年以上の老舗が継ぎ足す秘伝のタレで、艶やかに焼き上げて完成。</p>
+        </li>
+      </ol>
+
+      <!-- 名物料理 -->
+      <div class="dishes">
+        <h3 class="dishes-title">うなぎの楽しみ方</h3>
+        <div class="dishes-grid">
+          <div class="dish">
+            <div class="dish-icon" aria-hidden="true">🍱</div>
+            <h4>うな丼</h4>
+            <p>蒲焼きを飯の上にのせた、浜名湖の力強い一品。タレの香りと共に。</p>
+          </div>
+          <div class="dish">
+            <div class="dish-icon" aria-hidden="true">🎋</div>
+            <h4>うな重</h4>
+            <p>重箱に丁寧に盛り付けた、格式ある味わい。蓋を開ける瞬間の喜び。</p>
+          </div>
+          <div class="dish">
+            <div class="dish-icon" aria-hidden="true">🍵</div>
+            <h4>白焼き</h4>
+            <p>わさびと醤油で素材そのものを。蒲焼きとはひと味違う上品な味わい。</p>
+          </div>
+          <div class="dish">
+            <div class="dish-icon" aria-hidden="true">🌿</div>
+            <h4>うざく</h4>
+            <p>きゅうりと酢の物で。浜名湖・遠州の郷土料理として古くから愛されています。</p>
+          </div>
+          <div class="dish">
+            <div class="dish-icon" aria-hidden="true">🍶</div>
+            <h4>ひつまぶし</h4>
+            <p>名古屋流の食べ方。三通りの楽しみ方で最後まで飽きません。</p>
+          </div>
+          <div class="dish">
+            <div class="dish-icon" aria-hidden="true">♨️</div>
+            <h4>う巻き</h4>
+            <p>卵でくるりと巻いた上品な一品。椀ものやおつまみにも最適です。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 名店紹介 -->
+  <section class="section section-shops" id="shops">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-eyebrow">Renowned Restaurants</p>
+        <h2 class="section-title">浜名湖の名店</h2>
+        <div class="title-rule" aria-hidden="true"></div>
+      </div>
+
+      <p class="section-lead">
+        浜名湖の周辺には、伝統の味を守る老舗から、新しい感性を加えた店まで、<br />
+        個性豊かなうなぎの名店が並びます。
+      </p>
+
+      <div class="shop-grid">
+        <article class="shop-card">
+          <div class="shop-tag">創業百年</div>
+          <h3>炭焼うなぎ 魚政</h3>
+          <p class="shop-loc">浜松市／中区和地山</p>
+          <p>地焼き一筋の伝統派。秘伝のタレと備長炭の香ばしさは地元民の誇り。</p>
+        </article>
+        <article class="shop-card">
+          <div class="shop-tag">名店</div>
+          <h3>うなぎのたなか</h3>
+          <p class="shop-loc">浜松市／西区雄踏町</p>
+          <p>浜名湖畔の立地でいただける、活きの良さにこだわる実力派の一軒。</p>
+        </article>
+        <article class="shop-card">
+          <div class="shop-tag">老舗</div>
+          <h3>うな友</h3>
+          <p class="shop-loc">湖西市／鷲津</p>
+          <p>ふんわりと蒸し上げる関西風の技。関東派とは異なる優しい口あたり。</p>
+        </article>
+        <article class="shop-card">
+          <div class="shop-tag">湖畔</div>
+          <h3>浜乃うなぎ まるみつ</h3>
+          <p class="shop-loc">浜松市／北区三ヶ日町</p>
+          <p>三ヶ日の自然に囲まれた、静かな隠れ家。景色と共に味わう贅沢。</p>
+        </article>
+        <article class="shop-card">
+          <div class="shop-tag">新風</div>
+          <h3>鰻 炭火焼 一</h3>
+          <p class="shop-loc">浜松市／中区板屋町</p>
+          <p>カウンター席で焼き上がる様子を眺める、新しいうなぎの楽しみ方。</p>
+        </article>
+        <article class="shop-card">
+          <div class="shop-tag">風土</div>
+          <h3>うなぎ料理 あつみ</h3>
+          <p class="shop-loc">磐田市／見付</p>
+          <p>遠州の旬をいかした一品料理も評判。うなぎ以外の魅力も詰まった店。</p>
+        </article>
+      </div>
+
+      <p class="disclaimer">
+        ※ 上記は当地に伝わる名店・実在の地域性を踏まえた一例です。<br />
+        訪問前に最新の営業時間・予約状況をご確認ください。
+      </p>
+    </div>
+  </section>
+
+  <!-- 視覚的区切り：波と夕陽 -->
+  <section class="banner" aria-hidden="false">
+    <div class="banner-inner">
+      <p class="banner-jp">「土用の丑の日」</p>
+      <p class="banner-quote">
+        暑い時はうなぎを食べて、元気を出さねばならん。<br />
+        <span>― 平賀源内</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- アクセス -->
+  <section class="section section-visit" id="visit">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-eyebrow">Visit Hamana-ko</p>
+        <h2 class="section-title">浜名湖へのアクセス</h2>
+        <div class="title-rule" aria-hidden="true"></div>
+      </div>
+
+      <div class="visit-grid">
+        <div class="visit-card">
+          <div class="visit-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="36" height="36"><path d="M8 44h48M14 44V24a18 18 0 0 1 36 0v20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle cx="32" cy="16" r="3" fill="currentColor"/></svg>
+          </div>
+          <h3>東京から</h3>
+          <p>東海道新幹線「のぞみ」で浜松駅へ約1時間30分。浜松駅前からうなぎ店へ。</p>
+        </div>
+        <div class="visit-card">
+          <div class="visit-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="36" height="36"><path d="M8 48l8-12 10 6 10-16 10 10 8-4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="48" cy="20" r="4" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+          </div>
+          <h3>大阪から</h3>
+          <p>東海道新幹線「のぞみ」で浜松駅へ約1時間50分。浜名湖サービスエリアで休憩も。</p>
+        </div>
+        <div class="visit-card">
+          <div class="visit-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="36" height="36"><path d="M16 8v8M48 8v8M8 22h48v22a8 8 0 0 1-8 8H16a8 8 0 0 1-8-8V22z" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="24" cy="36" r="2" fill="currentColor"/><circle cx="40" cy="36" r="2" fill="currentColor"/></svg>
+          </div>
+          <h3>最寄り</h3>
+          <p>JR「浜松駅」「舞阪駅」「新居町駅」が主要玄関。レンタサイクルで湖畔巡りも。</p>
+        </div>
+      </div>
+
+      <div class="season">
+        <h3>うなぎが一番おいしい季節</h3>
+        <div class="season-bar" role="img" aria-label="うなぎの旬カレンダー">
+          <div class="season-month"><span>1</span></div>
+          <div class="season-month"><span>2</span></div>
+          <div class="season-month"><span>3</span></div>
+          <div class="season-month"><span>4</span></div>
+          <div class="season-month"><span>5</span></div>
+          <div class="season-month"><span>6</span></div>
+          <div class="season-month hot"><span>7</span><em>土用丑</em></div>
+          <div class="season-month hot"><span>8</span><em>夏</em></div>
+          <div class="season-month"><span>9</span></div>
+          <div class="season-month"><span>10</span></div>
+          <div class="season-month good"><span>11</span><em>晩秋</em></div>
+          <div class="season-month good"><span>12</span><em>冬越し</em></div>
+        </div>
+        <p class="season-note">
+          脂がのる<strong>秋から冬</strong>と、夏バテ予防の<strong>土用の丑</strong>（7〜8月）が二度の旬。<br />
+          一年を通じて、浜名湖のうなぎは美味です。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section section-cta">
+    <div class="container">
+      <div class="cta-inner">
+        <h2>浜名湖、うなぎ。<br />ふたりの物語が始まる。</h2>
+        <p>風土と技と人。一尾のうなぎに、すべてが詰まっています。</p>
+        <div class="hero-cta">
+          <a href="#shops" class="btn btn-primary">名店を探す</a>
+          <a href="#about" class="btn btn-ghost">物語を読む</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- フッター -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="footer-mark">浜名湖うなぎ</span>
+          <p>湖の恵み、極上の味。</p>
+        </div>
+        <div class="footer-links">
+          <h4>Contents</h4>
+          <ul>
+            <li><a href="#about">浜名湖うなぎとは</a></li>
+            <li><a href="#tradition">三大産地</a></li>
+            <li><a href="#craft">職人の技</a></li>
+            <li><a href="#shops">名店紹介</a></li>
+            <li><a href="#visit">アクセス</a></li>
+          </ul>
+        </div>
+        <div class="footer-meta">
+          <h4>Information</h4>
+          <p>このサイトは浜名湖うなぎの魅力を伝えるためのコンセプトサイトです。<br />記載の内容・店舗情報等は一例であり、季節の営業状況により変動します。</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> 浜名湖うなぎ 公式サイト — All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
